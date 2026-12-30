@@ -29,4 +29,4 @@ I build and run several small apps side by side, mostly in Vietnamese. You can o
 
 ## Find me
 
-I make short videos about building apps with AI and English for IT people: [TikTok @thankz.b.content](https://www.tiktok.com/@thankz.b.content)
+Email: [thanhduyking1703@gmail.com](mailto:thanhduyking1703@gmail.com)
