@@ -20,6 +20,8 @@ I build and run several small apps side by side, mostly in Vietnamese. You can o
 
 - **[shortform-clip-builder](https://github.com/ThanhDuy-1732/shortform-clip-builder)**: turns a written script into a finished vertical video with voiceover, word-highlighted subtitles and an automatic check before it calls a clip done.
 - **[lyrics-type-beat](https://github.com/ThanhDuy-1732/lyrics-type-beat)**: writes Vietnamese song lyrics and instrumental type beats, with Suno-ready prompts and a MIDI sketch.
+- **[cv-proof](https://github.com/ThanhDuy-1732/cv-proof)**: checks each claim in a developer CV against your code and commits, then rewrites the CV for a job ad in Vietnamese and English, keeping only the claims that hold up.
+- **[defend-your-code](https://github.com/ThanhDuy-1732/defend-your-code)**: interviews you about your own repository in Vietnamese or English, scores each answer against the code, and asks your weak spots again in later sessions.
 
 ## What I use
 
